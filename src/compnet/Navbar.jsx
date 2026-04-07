@@ -8,8 +8,8 @@ const Navbar = () => {
     const [dark, setDark] = useDarkMode();
 
     return (
-        <nav className="bg-white text-black dark:bg-gray-900 dark:text-white shadow-md fixed w-full top-0 left-0 z-50">
-            <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <nav className="bg-white text-black dark:bg-gray-900 dark:text-white shadow-md fixed w-full top-0 left-0 z-50 ">
+            <div className="max-w-8xl mx-auto px-20 py-4 flex justify-between items-center">
 
                 {/* Logo */}
                 <div className="text-2xl font-bold text-blackh-16 justify-center" >Material Tailwind</div>
